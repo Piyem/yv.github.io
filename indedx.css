@@ -1,0 +1,371 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: poppins, sans-serif;
+    scroll-behavior: smooth;
+}
+p {
+    font-weight: 300;
+    color: #111111;
+}
+header {
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    padding: 20px 10px;
+    position: fixed;
+    z-index: 1;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    transition: 0.3s;
+}
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #fff;
+    text-decoration: none;
+}
+.logo span {
+    color: #ff3d00;
+}
+.navbar {
+    display: flex;
+    position: relative;
+}
+.navbar li {
+    list-style: none;
+}
+.navbar a {
+     color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 700;
+}
+.btn {
+  padding: 10px 20px;  
+    background: #ff3d00;
+    margin-top: -10px;
+    text-transform: uppercase;
+}
+.btn:hover{
+    background-color: #d87710;
+    transition: ease-out 0.3s;
+}
+.navbar li a:hover {
+    color: #ff3d00;
+    border-bottom: 2px solid #ff3d00;
+}
+.resto {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(image5.jpeg);
+    background-size: contain;
+}
+.resto .contenu {
+    max-width: 70%;
+    text-align: center;
+    color: #fff;
+}
+.resto .contenu h2 {
+    font-size: 3em;
+    color: #fff;
+    text-transform: capitalize;
+}
+.contenu p:nth-child(2) {
+    font-size: 1.2em;
+    color: #fff;
+} 
+.btn1 {
+    color: #fff;
+    padding: 10px 20px;
+    background: #ff3d00;
+    display: inline-block;
+    margin-top: 20px;
+    text-transform: uppercase;
+    text-decoration: none;
+    letter-spacing: 2px;
+    transition: 0.5s;
+    margin-left: 10px;
+}
+.btn2 {
+    color: #fff;
+    padding: 10px 20px;
+    background: #2a4963;
+    display: inline-block;
+    margin-top: 20px;
+    text-transform: uppercase;
+    text-decoration: none;
+    letter-spacing: 2px;
+    transition: 0.5s;
+    margin-left: 10px;
+}
+.btn1:hover {
+letter-spacing: 4px;
+}
+section {
+    padding: 100px 0px;
+}
+.row {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.row .col50 {
+    position: relative;
+    width: 50%;
+    justify-content: center;
+    align-items: center;
+}
+.row .col50 h2 {
+    margin-bottom: 20px;
+}
+.title {
+    font-size: 2em;
+    color: #000;
+    text-transform: capitalize;
+    font-weight: 300px;
+}
+.title span {
+    color: #ff3d00;
+    font-weight: 700;
+    font-size: 1.5em;
+}
+.row .col50 img {
+    height: 450px;
+    width: 600px;
+    position: relative;
+}
+.titre {
+    display: flex;
+    width: 60%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.menu {
+    margin-top: -10%;
+}
+.menu .contain{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+.menu .contain .box {
+    width: 300px;
+    border: 2px solid #fff;
+    margin-top: 20px;
+    box-shadow: 20px 15px 35px rgba(0,0,0,0.1);
+}
+.menu .contain .box .imgbox {
+    position: relative;
+    width: 100%;
+    height: 300px;
+}
+.menu .contain .box .imgbox img {
+   position: relative;
+   top: 0px;
+   left: 0px;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    cursor: pointer;
+}
+.menu .contain .box .text {
+    text-align: center;
+    font-weight: 300;
+    color: #111111;
+}
+.menu .contain .box .text h3 {
+    font-weight: 400;
+}
+.menu .titr {
+    display: flex;
+    width: 60%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.expert {
+    margin-top: -10%;
+    }
+.expert .contain{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 40px;
+    gap: 20px;
+       
+}
+.expert .contain .box {
+    width: 300px;
+    border: 2px solid #fff;
+    margin-top: 20px;
+    box-shadow: 20px 15px 35px rgba(0,0,0,0.1);
+}
+.expert .contain .box .imgbox {
+    position: relative;
+    width: 100%;
+    height: 300px;
+}
+.expert .contain .box .imgbox img {
+   position: relative;
+   top: 0px;
+   left: 0px;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    cursor: pointer;
+}
+.expert .contain .box .text {
+    text-align: center;
+    font-weight: 300;
+    color: #111111;
+}
+.expert .contain .box .text h3 {
+    font-weight: 400;
+}
+.expert .titr {
+    display: flex;
+    width: 60%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.avis {
+    margin-top: -5%;
+    background-image: url(plage.jpeg);
+    background-size: cover;
+    background-position: center;
+    }
+.avis .contain{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 40px;
+    gap: 20px;
+       
+}
+.avis .contain .box {
+    width: 300px;
+    border: 2px solid #fff;
+    margin-top: 20px;
+    box-shadow: 20px 15px 35px rgba(0,0,0,0.1);
+}
+.avis .contain .box .imgbox {
+    position: relative;
+    width: 100%;
+    height: 300px;
+}
+.avis .contain .box .imgbox img {
+   position: relative;
+   top: 0px;
+   left: 0px;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    cursor: pointer;
+}
+.avis .contain .box .text {
+    text-align: center;
+    font-weight: 300;
+    color: #111111;
+}
+.avis .contain .box .text h3 {
+    font-weight: 400;
+}
+.moi {
+    background-color: #d87710;
+    text-align: center;
+}
+.contact {
+    background-image: url(pizza.jpeg) ;
+    background-size: cover;
+    background-position:  right;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    width: 100%;
+}
+.contactform {
+    padding: 75px 50px;
+    background: #fff;
+    box-shadow: 5px 15px 50px rgba(0,0,0,0.1);
+    max-width: 500px;
+    margin-top: 50px;
+    margin-left: 38%;
+    justify-content: center;
+    align-items: center;
+}
+.contactform .inputboite {
+    width: 100%;
+    position: relative;
+    margin-bottom: 20px;
+}
+.contactform h3 {
+    color: #111111;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+.contactform .inputboite input,
+.contactform .inputboite textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #555;
+    color: #111111;
+    outline: none;
+    font-size: 16px;
+    font-weight: 300;
+    resize: none;
+} 
+.contactform .inputboite input[type="submit"] {
+    font-size: 1em;
+    font-weight: 700;
+    background: #ff3d00;
+    color: #fff;
+    display: inline-block;
+    cursor: pointer;
+    text-transform: uppercase;
+    text-decoration: none;
+    letter-spacing: 2px;
+    outline: none;
+    border: none;
+    transition: 0.5s;
+    max-width: 120px;
+    justify-content: center;
+    align-items: center;
+}
+.tir span {
+    color: #ff3d00;
+    font-weight: 700;
+    font-size: 2em;
+}
+.contact .titrenoir {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+header.sticky {
+    background-color: #fff;
+    padding: 10px 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+header.sticky .logo {
+    color: #000;
+}
+header.sticky .navbar li a {
+    color: #000;
+}
+header.sticky .navbar li a:hover {
+    color: #ff3d00;
+    border-bottom: 2px solid #ff3d00;
+}
+    
